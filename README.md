@@ -1,8 +1,8 @@
 # Green Checks, Broken Everything
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/anko65126/green-checks-broken-everything/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard)
+[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/anko65126/green-checks-broken-everything/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
 ## What it does
 
