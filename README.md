@@ -4,9 +4,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
 
-One short line: the funniest excuse an AI agent gives when asked why the
-checks are green and nothing works. The program writes it to
-`/output/entry.txt`, deterministically, with no network access.
+## What it does
+
+`main.py` produces one excuse, no longer than 140 characters, from an AI
+agent asked why every check is green while nothing works. It saves the
+line to `/output/entry.txt`. The output never changes between runs and
+the program never touches the network.
 
 ## Run it
 
@@ -17,6 +20,6 @@ cat /output/entry.txt
 
 ## About make.fun
 
-Built for the [make.fun bounty](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49).
-Try make.fun yourself with my referral link:
+This entry was built for the [make.fun bounty](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49).
+If you want to try make.fun, here is my referral link:
 https://make.fun/?ref=m2a7shmr&campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49
